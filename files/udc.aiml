@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+  <category>
+    <pattern>*</pattern>
+    <template>I have no answer for that.</template>
+  </category>
+<category>
+    <pattern>apa itu in ear monitor</pattern>
+    <template>in ear monitor adalah perangkat audio yang digunakan untuk memonitor suara langsung ke telinga pengguna.</template>
+</category>
+<category>
+    <pattern>apa kegunaan in ear monitor</pattern>
+    <template>in ear monitor digunakan untuk mendengar suara dengan lebih jelas saat mendengarkan musik atau sekedar mendengarkan audio.</template>
+</category>
+<category>
+    <pattern>kenapa musisi pakai in ear monitor</pattern>
+    <template>agar mereka bisa mendengar instrumen dan vokal dengan akurat meski suara panggung sangat keras.</template>
+</category>
+<category>
+    <pattern>apa bedanya iem dan earphone biasa</pattern>
+    <template>iem memiliki isolasi suara lebih baik dan detail audio lebih tinggi dibanding earphone biasa.</template>
+</category>
+<category>
+    <pattern>apa kelebihan in ear monitor</pattern>
+    <template>kelebihannya meliputi kualitas suara detail, isolasi tinggi, dan kenyamanan saat tampil.</template>
+</category>
+<category>
+    <pattern>apa kekurangan in ear monitor</pattern>
+    <template>harganya cenderung lebih mahal dan perlu fitting yang tepat agar nyaman.</template>
+</category>
+<category>
+    <pattern>apa itu custom iem</pattern>
+    <template>custom iem adalah in ear monitor yang dibuat sesuai bentuk telinga pengguna untuk kenyamanan maksimal.</template>
+</category>
+<category>
+    <pattern>bagaimana cara merawat in ear monitor</pattern>
+    <template>bersihkan eartips, simpan di case, dan hindari kelembapan berlebih.</template>
+</category>
+<category>
+    <pattern>apakah in ear monitor bagus untuk gaming</pattern>
+    <template>ya, banyak iem yang memiliki detail suara bagus sehingga cocok untuk gaming.</template>
+</category>
+<category>
+    <pattern>bagaimana memilih in ear monitor yang bagus</pattern>
+    <template>pilih berdasarkan kualitas driver, kenyamanan, dan karakter suara yang sesuai kebutuhan.</template>
+</category>
+</aiml>
